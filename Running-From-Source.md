@@ -5,7 +5,7 @@ First, you will need [Python](https://www.python.org/downloads/) installed on yo
 The next thing you should do is install the dependencies using pip, which comes with Python if you used the installer. The dependencies are `pygame` (this is the best way to play music with Python for some reason), `numpy`, and `pyenet`. The actual versions should be even less important than the version of Python, but the ones I used are `pygame 2.0.0`, `pyenet 1.3.14`, and `numpy 1.19.3`. <br>
 I'm going to write these instructions mostly for MacOS, but it's basically the same for Windows and Linux. The main difference is with Windows where you run the console in "admin mode" rather than using `sudo` and `pip3` or `python3` can be replaced by `pip` and `py` respectively. <br>
 First, open a terminal (command prompt in Windows) window. On Mac, this can usually be found in your /Applications/Utilities folder. <br>
-Next, run the commands:(just type it out and then press enter) <br>
+Next, run (just type it into the window and then press enter) the commands: <br>
 `sudo pip3 install numpy` <br>
 `sudo pip3 install pyenet` <br>
 `sudo pip3 install pygame` <br>
