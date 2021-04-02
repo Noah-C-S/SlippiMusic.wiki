@@ -3,11 +3,11 @@ The source code is more portable and more trustworthy than the executables that 
 ## Prerequisites
 First, you will need [Python](https://www.python.org/downloads/) installed on your computer. I developed and tested this using Python 3.9, but other versions might work as well. If it doesn't work with an older or newer version, try using Python 3.9. <br>
 The next thing you should do is install the dependencies using pip, which comes with Python if you used the installer. The dependencies are `pygame` (this is the best way to play music with Python for some reason), `pyenet`, and for versions lower than 1.2, `numpy`. The actual versions should be even less important than the version of Python, but the ones I used are `pygame 2.0.0`, `pyenet 1.3.14`, and `numpy 1.19.3`. <br>
-I'm going to write these instructions mostly for MacOS, but it's basically the same for Windows and Linux. The main difference is with Windows where you run the console in "admin mode" rather than using `sudo`, and `pip3` or `python3` can be replaced by `pip` and `py` respectively. <br>
+I'm going to write these instructions mostly for MacOS, but it's basically the same for Windows and Linux. The main difference is with Windows where you run the console in "admin mode", and `pip3` or `python3` can be replaced by `pip` and `py` respectively. <br>
 First, open a terminal (command prompt in Windows) window. On Mac, this can usually be found in your /Applications/Utilities folder. <br>
 Next, run (just type it into the window and then press enter) the commands: <br>
-`sudo pip3 install pyenet` <br>
-`sudo pip3 install pygame` <br>
+`pip3 install pyenet` <br>
+`pip3 install pygame` <br>
 You will also need to use pip to install `numpy` for versions older than 1.2. The first time you use sudo, it will ask for your password. It means "super user do" and essentially runs the command with elevated privileges. Pip is a very well-known and trusted program, so I wouldn't worry about running it with this kind of access. 
 ## Actually running the program
 Once you've done all that, you should be able to run the program. Download the source code from one of the [releases](https://github.com/Noah-C-S/SlippiMusic/releases) and extract it somewhere on your computer. First, set up all of the settings and music just like if you were using the executable version by filling in the fields in the melee/config.txt file. Next, in your terminal window, navigate to whichever folder you put it in by running `cd absolute/path/to/folder/slippiMusic.py/is/located`. You can also use relative paths. `cd ..` brings you to the parent directory (so moves one folder up in your file system) and `ls` (`dir` on Windows) will tell you which files and other folders are located in whatever folder you're in. Once your terminal is in the directory containing slippiMusic.py, just run `python3 slippiMusic.py` and it should work. <br>
